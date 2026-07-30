@@ -206,9 +206,6 @@ The application supports product CRUD operations, unique SKU validation, stock r
 | 06. Inventory Management System | SQLite | Database CRUD, stock, sales and reports | ✅ Completed |
 
 <p align="center">
-  <a href="https://github.com/ipenetikarthik/python-mini-projects/tree/main/06-inventory-management-system">
-    <img src="https://img.shields.io/badge/View%20Project-Inventory%20Management-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="Inventory Management System">
-  </a>
   <a href="https://github.com/ipenetikarthik/python-mini-projects">
     <img src="https://img.shields.io/badge/View%20Repository-Python%20Mini%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Python Mini Projects">
   </a>
