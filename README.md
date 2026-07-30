@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I Peneti Karthik</h1>
+<h1 align="center">Hi 👋, I'm Peneti Karthik</h1>
 
 <h3 align="center">
 Python Developer | Backend Development Enthusiast | Analytical Problem Solver
 </h3>
 
 <p align="center">
-Building practical, reliable and maintainable software solutions using Python, SQL, REST APIs and modern development tools.
+Building practical, reliable and maintainable software solutions using Python, SQL, SQLite, REST APIs and modern development tools.
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@ Building practical, reliable and maintainable software solutions using Python, S
     <img src="https://img.shields.io/badge/GitHub-ipenetikarthik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/ipenetikarthik">
-    <img src="https://img.shields.io/badge/LinkedIn-Karthik%20Peneti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Peneti%20Karthik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://ipenetikarthik.blogspot.com/">
+  <a href="https://ipenetikarthik.blogpage.com">
     <img src="https://img.shields.io/badge/Blog-Visit%20My%20Blog-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog">
   </a>
 </p>
@@ -24,7 +24,7 @@ Building practical, reliable and maintainable software solutions using Python, S
 
 ## 👨‍💻 About Me
 
-I am a Python Developer with a strong foundation in Python, SQL, object-oriented programming, data structures, problem-solving, REST APIs, Git and GitHub.
+I am a Python Developer with a strong foundation in Python, SQL, SQLite, object-oriented programming, data structures, problem-solving, REST APIs, Git and GitHub.
 
 I enjoy analysing requirements, solving technical problems and developing clean, reliable and maintainable software applications. My primary interests include Python development, backend development, database management, API development and automation.
 
@@ -71,6 +71,7 @@ My engineering education helped me develop:
 
 <p>
   <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/REST-APIs-009688?style=for-the-badge" alt="REST APIs">
   <img src="https://img.shields.io/badge/JSON-Data%20Format-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
 </p>
@@ -90,15 +91,15 @@ My engineering education helped me develop:
 <table>
   <tr>
     <td><strong>Python</strong></td>
-    <td>Functions, collections, file handling, modules, exception handling, type hints and modular programming</td>
+    <td>Functions, collections, file handling, modules, exception handling, dataclasses, type hints and modular programming</td>
   </tr>
   <tr>
     <td><strong>Object-Oriented Programming</strong></td>
     <td>Classes, objects, constructors, inheritance, encapsulation, abstraction and polymorphism</td>
   </tr>
   <tr>
-    <td><strong>SQL</strong></td>
-    <td>CRUD operations, joins, subqueries, aggregate functions, constraints, keys and database relationships</td>
+    <td><strong>SQL and SQLite</strong></td>
+    <td>CRUD operations, joins, subqueries, aggregate functions, constraints, keys, indexes, transactions and database relationships</td>
   </tr>
   <tr>
     <td><strong>Backend Concepts</strong></td>
@@ -106,7 +107,7 @@ My engineering education helped me develop:
   </tr>
   <tr>
     <td><strong>Development Practices</strong></td>
-    <td>Clean code, input validation, error handling, debugging, documentation and version control</td>
+    <td>Clean code, input validation, error handling, debugging, documentation, database integrity and version control</td>
   </tr>
 </table>
 
@@ -116,15 +117,17 @@ My engineering education helped me develop:
 
 - Developing practical applications using Python
 - Strengthening backend-development fundamentals
-- Designing and working with SQL databases
+- Designing and working with SQL and SQLite databases
 - Understanding and implementing REST APIs
-- Writing readable and maintainable code
+- Writing readable, modular and maintainable code
 - Improving data structures and problem-solving skills
 - Learning testing, debugging and secure coding practices
+- Applying database constraints and transaction management
 - Using Git and GitHub professionally
 - Building a strong software-development portfolio
 
 ---
+
 ## 🚀 Featured Projects
 
 ### 01. Command-Line Task Manager
@@ -159,7 +162,7 @@ A command-line contact-management application supporting complete CRUD operation
 
 ### 04. Secure Password Generator
 
-A customizable command-line password generator built with Python’s `secrets` module for cryptographically secure randomness.
+A customizable command-line password generator built with Python's `secrets` module for cryptographically secure randomness.
 
 It supports multiple character groups, ambiguous-character exclusion, multiple-password generation and password-strength analysis.
 
@@ -177,16 +180,57 @@ A category-based command-line quiz application that loads questions from JSON an
 
 [View Project](https://github.com/ipenetikarthik/python-mini-projects/tree/main/05-quiz-application)
 
-### ✅ Python Mini Projects Progress: 5 Projects Completed
+---
 
-<p>
-  <a href="https://github.com/ipenetikarthik/python-mini-projects/tree/main/03-contact-management-system">
-    <img src="https://img.shields.io/badge/View%20Project-Contact%20Manager-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Contact Management System">
+### 06. Inventory Management System
+
+A professional command-line inventory application built with Python and SQLite for managing products, stock levels, sales and business reports.
+
+The application supports product CRUD operations, unique SKU validation, stock restocking, manual inventory adjustments, automatic stock reduction after sales, low-stock alerts, inventory-value calculations, stock-movement tracking and CSV exports.
+
+**Key concepts:** Python, SQLite, SQL CRUD operations, dataclasses, `Decimal`, database relationships, foreign keys, transactions, stock management, sales management, aggregate reports, validation and CSV exports.
+
+[View Project](https://github.com/ipenetikarthik/python-mini-projects/tree/main/06-inventory-management-system)
+
+---
+
+## ✅ Python Mini Projects Progress: 6 Projects Completed
+
+| Project | Storage | Main Concepts | Status |
+|---|---|---|---|
+| 01. Task Manager | JSON | Task CRUD, validation and file handling | ✅ Completed |
+| 02. Expense Tracker | JSON | Expense analysis and summaries | ✅ Completed |
+| 03. Contact Management System | JSON | CRUD, search, regex and duplicate prevention | ✅ Completed |
+| 04. Secure Password Generator | Runtime | Secure generation and strength analysis | ✅ Completed |
+| 05. Python Quiz Application | JSON | Quiz workflow, scoring and high scores | ✅ Completed |
+| 06. Inventory Management System | SQLite | Database CRUD, stock, sales and reports | ✅ Completed |
+
+<p align="center">
+  <a href="https://github.com/ipenetikarthik/python-mini-projects/tree/main/06-inventory-management-system">
+    <img src="https://img.shields.io/badge/View%20Project-Inventory%20Management-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="Inventory Management System">
   </a>
   <a href="https://github.com/ipenetikarthik/python-mini-projects">
     <img src="https://img.shields.io/badge/View%20Repository-Python%20Mini%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Python Mini Projects">
   </a>
 </p>
+
+---
+
+## 📈 Project Learning Progression
+
+The mini-project series follows a practical learning progression:
+
+```text
+Project 01 → Basic task CRUD and JSON storage
+Project 02 → Financial records, calculations and summaries
+Project 03 → Advanced CRUD, searching, regex and validation
+Project 04 → Secure programming, dataclasses and password analysis
+Project 05 → Structured quiz workflows, scoring and persistent high scores
+Project 06 → SQLite databases, transactions, stock management and reports
+```
+
+Each project introduces new concepts while reinforcing clean code, validation, documentation and version control.
+
 ---
 
 ## 💼 Professional Strengths
@@ -235,7 +279,7 @@ I am interested in opportunities related to:
 - Python Backend Development
 - Junior Software Development
 - REST API Development
-- Database Development
+- SQL and SQLite Database Development
 - Python Automation
 - Backend Application Development
 - Entry-Level Software Engineering
@@ -336,6 +380,10 @@ I look forward to contributing to meaningful projects, learning from experienced
 I believe software development is not only about writing code. It is also about understanding requirements, designing practical solutions, maintaining quality, documenting work clearly, accepting feedback and improving continuously.
 
 ---
+
+<p align="center">
+  <strong>Consistency. Discipline. Accountability.</strong>
+</p>
 
 <p align="center">
   <strong>Engineering mindset. Developer journey. Continuous learning.</strong>
