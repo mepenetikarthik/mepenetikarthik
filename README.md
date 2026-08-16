@@ -221,6 +221,108 @@ I am continuously strengthening my knowledge and practical experience in:
 </table>
 
 ---
+## 🚀 Featured Projects
+
+### 01. Command-Line Task Manager
+
+A menu-driven Python application for creating, viewing, completing and deleting tasks with JSON-based local storage.
+
+**Key concepts:** Python, JSON, file handling, functions, validation, exception handling and type hints.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/01-task-manager)
+
+---
+
+### 02. Command-Line Expense Tracker
+
+A Python expense-management application that records expenses and generates category-wise and monthly summaries.
+
+**Key concepts:** Python, JSON, datetime, calculations, sorting, validation, exception handling and TypedDict.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/02-expense-tracker)
+
+---
+
+### 03. Contact Management System
+
+A command-line contact-management application supporting complete CRUD operations, search, validation, duplicate prevention and JSON storage.
+
+**Key concepts:** Python, JSON, regular expressions, CRUD operations, validation, searching, exception handling and strict type hints.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/03-contact-management-system)
+
+---
+
+### 04. Secure Password Generator
+
+A customizable command-line password generator built with Python's `secrets` module for cryptographically secure randomness.
+
+It supports multiple character groups, ambiguous-character exclusion, multiple-password generation and password-strength analysis.
+
+**Key concepts:** Python, secrets, dataclasses, security, input validation, secure shuffling, password analysis and Pylance-safe typing.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/04-password-generator)
+
+---
+
+### 05. Python Quiz Application
+
+A category-based command-line quiz application that loads questions from JSON and supports difficulty selection, randomized questions, answer explanations, grading and high-score tracking.
+
+**Key concepts:** Python, JSON, random sampling, dataclasses, TypedDict, filtering, validation, score calculation, file handling and strict type annotations.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/05-quiz-application)
+
+---
+
+### 06. Inventory Management System
+
+A professional command-line inventory application built with Python and SQLite for managing products, stock levels, sales and business reports.
+
+The application supports product CRUD operations, unique SKU validation, stock restocking, manual inventory adjustments, automatic stock reduction after sales, low-stock alerts, inventory-value calculations, stock-movement tracking and CSV exports.
+
+**Key concepts:** Python, SQLite, SQL CRUD operations, dataclasses, `Decimal`, database relationships, foreign keys, transactions, stock management, sales management, aggregate reports, validation and CSV exports.
+
+[View Project](https://github.com/mepenetikarthik/python-mini-projects/tree/main/06-inventory-management-system)
+
+---
+
+## ✅ Python Mini Projects Progress: 6 Projects Completed
+
+| Project | Storage | Main Concepts | Status |
+|---|---|---|---|
+| 01. Task Manager | JSON | Task CRUD, validation and file handling | ✅ Completed |
+| 02. Expense Tracker | JSON | Expense analysis and summaries | ✅ Completed |
+| 03. Contact Management System | JSON | CRUD, search, regex and duplicate prevention | ✅ Completed |
+| 04. Secure Password Generator | Runtime | Secure generation and strength analysis | ✅ Completed |
+| 05. Python Quiz Application | JSON | Quiz workflow, scoring and high scores | ✅ Completed |
+| 06. Inventory Management System | SQLite | Database CRUD, stock, sales and reports | ✅ Completed |
+
+<p align="center">
+  <a href="https://github.com/mepenetikarthik/python-mini-projects/tree/main/06-inventory-management-system">
+    <img src="https://img.shields.io/badge/View%20Project-Inventory%20Management-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="Inventory Management System">
+  </a>
+  <a href="https://github.com/mepenetikarthik/python-mini-projects">
+    <img src="https://img.shields.io/badge/View%20Repository-Python%20Mini%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Python Mini Projects">
+  </a>
+</p>
+
+## 📈 Project Learning Progression
+
+The mini-project series follows a practical learning progression:
+
+```text
+Project 01 → Basic task CRUD and JSON storage
+Project 02 → Financial records, calculations and summaries
+Project 03 → Advanced CRUD, searching, regex and validation
+Project 04 → Secure programming, dataclasses and password analysis
+Project 05 → Structured quiz workflows, scoring and persistent high scores
+Project 06 → SQLite databases, transactions, stock management and reports
+```
+
+Each project introduces new concepts while reinforcing clean code, validation, documentation and version control.
+
+
 ## 🤝 Professional Strengths
 
 - Analytical problem solving
@@ -329,7 +431,21 @@ These qualities continue to guide my approach to software development and profes
 
 ---
 
+I am interested in opportunities related to:
 
+- Python Development
+- Python Backend Development
+- Junior Software Development
+- REST API Development
+- SQL and SQLite Database Development
+- Python Automation
+- Backend Application Development
+- Entry-Level Software Engineering
+- Graduate Software Engineering
+
+I look forward to contributing to meaningful projects, learning from experienced professionals and continuously improving my technical abilities.
+
+---
 ## 🔗 Profile Links
 
 | Platform | Profile |
