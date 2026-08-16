@@ -32,11 +32,13 @@ I enjoy understanding business requirements, analysing technical challenges and 
 
 Previously, I worked with **Cognizant Technology Solutions**, where I gained professional experience in software engineering, application testing, automation, debugging, SDLC, STLC and Agile development practices.
 
-I hold a degree in **Mechanical Engineering from Amrita Vishwa Vidyapeetham, Coimbatore**. My engineering background strengthened my analytical thinking, mathematical reasoning, technical understanding, attention to detail and structured problem-solving approach.
+I hold a degree in **Mechanical Engineering from Amrita Vishwa Vidyapeetham, Coimbatore**. I chose Mechanical Engineering because of my passion for science, engineering, innovation and the aspiration to serve the country through prestigious research and defence organisations such as **DRDO** and **ISRO**.
 
-My preparation for the **UPSC Civil Services Examination** further strengthened my consistency, resilience, research ability, written communication, time management and analytical thinking.
+My engineering education strengthened my analytical thinking, mathematical reasoning, technical understanding, attention to detail and structured approach to solving complex problems. I remain grateful for the knowledge, discipline and engineering mindset that I developed during graduation.
 
-I continuously focus on improving my knowledge of **Python backend development, REST APIs, databases, system design and software engineering practices** while building solutions that are reliable, maintainable and scalable.
+My preparation for the UPSC Civil Services Examination further strengthened my consistency, patience, resilience, time management, analytical ability and capacity to understand complex subjects.
+
+Today, I apply this combination of engineering knowledge, disciplined preparation and continuous learning to software development. I believe that good software is created by understanding the problem clearly, designing a practical solution, writing maintainable code and continuously improving through feedback and experience.
 
 ---
 
@@ -75,6 +77,25 @@ It has strengthened not only my Python and backend development skills, but also 
 > **Good development is not only about making something work — it is about building solutions that are reliable, maintainable, scalable and useful.**
 
 ---
+## 🎓 Education
+
+### Bachelor of Technology in Mechanical Engineering
+
+**Amrita Vishwa Vidyapeetham, Coimbatore**
+
+My engineering education helped me develop:
+
+- Analytical and logical reasoning
+- Mathematical problem-solving
+- Engineering design thinking
+- Technical documentation skills
+- Understanding of complex systems
+- Attention to accuracy and detail
+- Structured problem-solving
+- Discipline and continuous learning
+
+---
+
 
 ### 💻 Senior Software Engineer — Cognizant Technology Solutions
 
@@ -174,7 +195,32 @@ I am continuously strengthening my knowledge and practical experience in:
 - Scalable Application Development
 
 ---
+## 🧠 Core Knowledge
 
+<table>
+  <tr>
+    <td><strong>Python</strong></td>
+    <td>Functions, collections, file handling, modules, exception handling, dataclasses, type hints and modular programming</td>
+  </tr>
+  <tr>
+    <td><strong>Object-Oriented Programming</strong></td>
+    <td>Classes, objects, constructors, inheritance, encapsulation, abstraction and polymorphism</td>
+  </tr>
+  <tr>
+    <td><strong>SQL and SQLite</strong></td>
+    <td>CRUD operations, joins, subqueries, aggregate functions, constraints, keys, indexes, transactions and database relationships</td>
+  </tr>
+  <tr>
+    <td><strong>Backend Concepts</strong></td>
+    <td>REST APIs, JSON, request-response flow, authentication fundamentals and database integration</td>
+  </tr>
+  <tr>
+    <td><strong>Development Practices</strong></td>
+    <td>Clean code, input validation, error handling, debugging, documentation, database integrity and version control</td>
+  </tr>
+</table>
+
+---
 ## 🤝 Professional Strengths
 
 - Analytical problem solving
@@ -244,6 +290,45 @@ I am continuously strengthening my knowledge and practical experience in:
 </p>
 
 ---
+
+## 💼 Professional Strengths
+
+- Analytical thinking
+- Engineering mindset
+- Problem-solving ability
+- Discipline and consistency
+- Patience and resilience
+- Attention to detail
+- Time management
+- Adaptability
+- Technical curiosity
+- Clear communication
+- Independent learning
+- Team collaboration
+- Responsibility and accountability
+- Commitment to continuous improvement
+
+---
+
+## 🏛️ UPSC Preparation
+
+My preparation for the UPSC Civil Services Examination was an important part of my personal and professional development.
+
+It strengthened my:
+
+- Discipline and consistency
+- Analytical and reasoning abilities
+- Time and priority management
+- Patience under pressure
+- Ability to understand complex subjects
+- Resilience after setbacks
+- Long-term focus
+- Continuous-learning mindset
+
+These qualities continue to guide my approach to software development and professional growth.
+
+---
+
 
 ## 🔗 Profile Links
 
