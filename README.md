@@ -15,7 +15,7 @@ Building reliable, maintainable and scalable backend applications using Python, 
   <a href="https://www.linkedin.com/in/ipenetikarthik">
     <img src="https://img.shields.io/badge/LinkedIn-Peneti%20Karthik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://ipenetikarthik.blogpage.com">
+  <a href="https://penetikarthik.blogpage.com">
     <img src="https://img.shields.io/badge/Blog-Visit%20My%20Blog-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog">
   </a>
 </p>
