@@ -1,4 +1,4 @@
-```markdown
+
 <h1 align="center">Hi 👋, I'm Peneti Karthik</h1>
 
 <h3 align="center">
